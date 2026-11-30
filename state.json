@@ -176,6 +176,36 @@
       "source_url": "https://www.pokeca-zanmai.jp/amazon-lottery/",
       "source_name": "ポケざんまい",
       "first_seen": "2026-11-01T11:02:06+09:00"
+    },
+    "https://premium.gamepedia.jp/pokeca/archives/26634|ポケモンセンターオンライン|11/30": {
+      "key": "https://premium.gamepedia.jp/pokeca/archives/26634|ポケモンセンターオンライン|11/30",
+      "shop": "ポケモンセンターオンライン",
+      "product": "ポケカ福袋2027はいつから？エディオンの6BOX入り35,800円は抽選受付中",
+      "kind": "抽選",
+      "details": [
+        "グッズの福袋。再抽選は11月30日16:59まで",
+        "公式のお知らせを見る キャラホビの記事を見る"
+      ],
+      "link": "",
+      "release": "2026年11月29日",
+      "source_url": "https://premium.gamepedia.jp/pokeca/archives/26634",
+      "source_name": "攻略大百科",
+      "first_seen": "2026-11-30T13:04:01+09:00"
+    },
+    "https://premium.gamepedia.jp/pokeca/archives/26634|Amazon|": {
+      "key": "https://premium.gamepedia.jp/pokeca/archives/26634|Amazon|",
+      "shop": "Amazon",
+      "product": "ポケカ福袋2027はいつから？エディオンの6BOX入り35,800円は抽選受付中",
+      "kind": "予約",
+      "details": [
+        "12月中旬ごろから出品が増加。販売店独自の非公式福袋が中心",
+        "予約なし・先着のみが多い"
+      ],
+      "link": "",
+      "release": "2026年11月29日",
+      "source_url": "https://premium.gamepedia.jp/pokeca/archives/26634",
+      "source_name": "攻略大百科",
+      "first_seen": "2026-11-30T13:04:01+09:00"
     }
   },
   "articles": {
@@ -232,15 +262,15 @@
       "url": "https://www.pokeca-zanmai.jp/nojima/",
       "source_name": "ポケざんまい",
       "first_seen": "2026-11-05T12:22:32+09:00"
+    },
+    "https://premium.gamepedia.jp/pokeca/archives/26634": {
+      "title": "ポケカ福袋2027はいつから？エディオンの6BOX入り35,800円は抽選受付中｜ポケモンカード福袋の予約・発売日・中身",
+      "url": "https://premium.gamepedia.jp/pokeca/archives/26634",
+      "source_name": "攻略大百科",
+      "first_seen": "2026-11-30T13:04:01+09:00"
     }
   },
   "runs": [
-    {
-      "at": "2026-10-31T11:12:39+09:00",
-      "found": 10,
-      "new": 0,
-      "errors": []
-    },
     {
       "at": "2026-11-01T11:02:06+09:00",
       "found": 11,
@@ -413,6 +443,12 @@
       "at": "2026-11-29T12:36:41+09:00",
       "found": 11,
       "new": 0,
+      "errors": []
+    },
+    {
+      "at": "2026-11-30T13:04:01+09:00",
+      "found": 13,
+      "new": 2,
       "errors": []
     }
   ]
