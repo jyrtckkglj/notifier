@@ -206,6 +206,21 @@
       "source_url": "https://premium.gamepedia.jp/pokeca/archives/26634",
       "source_name": "攻略大百科",
       "first_seen": "2026-11-30T13:04:01+09:00"
+    },
+    "amazon|https://www.amazon.co.jp/dp/B0G1XB2STM": {
+      "key": "amazon|https://www.amazon.co.jp/dp/B0G1XB2STM",
+      "shop": "Amazon",
+      "product": "拡張パック 「ニンジャスピナー」",
+      "kind": "招待リクエスト",
+      "details": [
+        "招待リクエスト受付中(まとめサイト掲載)",
+        "受付開始: 2026年2月16日 （25日前）"
+      ],
+      "link": "https://www.amazon.co.jp/dp/B0G1XB2STM",
+      "release": "2026年3月13日",
+      "source_url": "https://www.pokeca-zanmai.jp/amazon-lottery/",
+      "source_name": "ポケざんまい",
+      "first_seen": "2026-12-01T20:38:58+09:00"
     }
   },
   "articles": {
@@ -271,12 +286,6 @@
     }
   },
   "runs": [
-    {
-      "at": "2026-11-01T11:02:06+09:00",
-      "found": 11,
-      "new": 1,
-      "errors": []
-    },
     {
       "at": "2026-11-02T11:16:28+09:00",
       "found": 11,
@@ -449,6 +458,12 @@
       "at": "2026-11-30T13:04:01+09:00",
       "found": 13,
       "new": 2,
+      "errors": []
+    },
+    {
+      "at": "2026-12-01T20:38:58+09:00",
+      "found": 13,
+      "new": 1,
       "errors": []
     }
   ]
