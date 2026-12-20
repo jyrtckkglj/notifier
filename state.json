@@ -221,6 +221,24 @@
       "source_url": "https://www.pokeca-zanmai.jp/amazon-lottery/",
       "source_name": "ポケざんまい",
       "first_seen": "2026-12-01T20:38:58+09:00"
+    },
+    "https://www.pokeca-zanmai.jp/lottery-list/|Amazon|": {
+      "key": "https://www.pokeca-zanmai.jp/lottery-list/|Amazon|",
+      "shop": "Amazon",
+      "product": "今受付中のポケモンカード",
+      "kind": "招待リクエスト",
+      "details": [
+        "拡張パック「30th CELEBRATION」BOX7,216円（税込）",
+        "常時受付 （招待リクエスト）",
+        "招待メールで通知",
+        "招待リクエスト",
+        "招待リクエストへ"
+      ],
+      "link": "https://www.amazon.co.jp/dp/B0GXCRBL5J",
+      "release": "",
+      "source_url": "https://www.pokeca-zanmai.jp/lottery-list/",
+      "source_name": "ポケざんまい",
+      "first_seen": "2026-12-20T10:45:40+09:00"
     }
   },
   "articles": {
@@ -283,15 +301,15 @@
       "url": "https://premium.gamepedia.jp/pokeca/archives/26634",
       "source_name": "攻略大百科",
       "first_seen": "2026-11-30T13:04:01+09:00"
+    },
+    "https://www.pokeca-zanmai.jp/lottery-list/": {
+      "title": "【毎日更新】今受付中のポケモンカード抽選・予約スケジュール一覧",
+      "url": "https://www.pokeca-zanmai.jp/lottery-list/",
+      "source_name": "ポケざんまい",
+      "first_seen": "2026-12-20T10:45:40+09:00"
     }
   },
   "runs": [
-    {
-      "at": "2026-11-20T12:55:12+09:00",
-      "found": 11,
-      "new": 0,
-      "errors": []
-    },
     {
       "at": "2026-11-21T12:52:11+09:00",
       "found": 11,
@@ -464,6 +482,12 @@
       "at": "2026-12-19T10:57:43+09:00",
       "found": 10,
       "new": 0,
+      "errors": []
+    },
+    {
+      "at": "2026-12-20T10:45:40+09:00",
+      "found": 11,
+      "new": 1,
       "errors": []
     }
   ]
